@@ -1,1 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ph.D. Thesis — Harisyam P V</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 740px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; background: #fff; }
+    header { border-bottom: 1px solid #e0e0e0; padding-bottom: 16px; margin-bottom: 24px; }
+    h1 { margin: 0 0 4px 0; font-size: 1.85rem; }
+    .subtitle { color: #333; margin: 0 0 14px 0; font-size: 1.05rem; }
+    nav { background: #f6f8fa; padding: 10px 14px; border-radius: 6px; }
+    nav a { margin-right: 16px; color: #0056b3; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    nav a.active { color: #1a1a1a; text-decoration: underline; }
+    a:hover { text-decoration: underline; }
+    h2 { font-size: 1.2rem; margin-top: 28px; margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+    .thesis-box { background: #f8f9fa; border-left: 4px solid #0056b3; padding: 14px 18px; margin-bottom: 24px; }
+    .thesis-box h3 { margin: 0 0 6px 0; font-size: 1.15rem; }
+    .thesis-box p { margin: 0; font-size: 0.95rem; color: #333; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 12px; font-size: 0.96rem; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e0e0e0; font-size: 0.9rem; color: #666; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Harisyam P V</h1>
+    <p class="subtitle">Ph.D. Dissertation Overview</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="thesis.html" class="active">Ph.D. Thesis</a>
+      <a href="collaborations.html">Industry Collaborations</a>
+      <a href="projects.html">Projects</a>
+      <a href="publications.html">Publications &amp; Patents</a>
+      <a href="news.html">News &amp; Featured</a>
+      <a href="activities.html">Activities &amp; Service</a>
+    </nav>
+  </header>
+
+  <div class="thesis-box">
+    <h3>Medium Voltage AC to Low Voltage DC Converters: Topology, Modulation &amp; Control</h3>
+    <p><strong>Degree:</strong> Doctor of Philosophy (Ph.D.), Department of Electrical Engineering, Indian Institute of Science (IISc), Bangalore &bull; <strong>Date:</strong> April 2026 &bull; <strong>Advisor:</strong> Prof. Kaushik Basu</p>
+  </div>
+
+  <section>
+    <h2>Overview &amp; Motivation</h2>
+    <p>
+      High-power DC applications—including electric vehicle (EV) fast-charging stations, AI data centers, utility-scale solar PV, and battery energy storage—require megawatt-scale interfaces to the medium voltage AC (MVAC) distribution grid. Conventional architectures rely on bulky line-frequency transformers (LFTs) and multiple conversion stages, reducing power density and efficiency. This dissertation develops compact, modular, high-frequency-isolated Solid-State Transformer (SST) architectures using low-voltage Silicon Carbide (SiC) devices.
+    </p>
+  </section>
+
+  <section>
+    <h2>Key Technical Contributions</h2>
+    <ul>
+      <li>
+        <strong>Single-Stage MVAC–LVDC Converter (Chapter 2):</strong> Proposed a modular input-series output-parallel (ISOP) single-stage topology combining line-frequency unfolders with three-level NPC legs and a shared DC-side H-bridge. Eliminates large electrolytic DC-link capacitors and halves module count, achieving <strong>95.8% peak efficiency</strong> and 3% current THD on a 1.5 kV, 5 kW SiC prototype.
+      </li>
+      <li>
+        <strong>Triple-Phase-Shift (TPS) Modulated Single-Stage Converter (Chapter 3):</strong> Introduced a four-leg DC-side bridge enabling independent per-phase TPS modulation. Reduced AC-side high-frequency RMS current stress by <strong>30%</strong> and achieved full-line-cycle Zero-Voltage Switching (ZVS), improving prototype efficiency to <strong>96.3%</strong> at 5 kW / 100 kHz.
+      </li>
+      <li>
+        <strong>Reduced-Device-Count Three-Leg Architecture (Chapter 4):</strong> Replaced the four-leg DC bridge with a three-leg bridge driving delta-connected high-frequency transformer windings. Preserved TPS current-stress reduction and wide ZVS operation with fewer switches, validated on a 100 kHz SiC prototype at <strong>96.1% efficiency</strong>.
+      </li>
+      <li>
+        <strong>MVAC to Isolated Multi-Port LVDC Converter (Chapter 5):</strong> Developed a cascaded H-bridge (CHB) multi-port architecture using a low-voltage Inter-Module Transformer (IMTx) to balance unequal port power flows without extra battery banks, additional bridges, or MV-insulated third windings. Validated on a two-port SiC prototype achieving <strong>95.3% efficiency</strong> and robust dynamic regulation under load steps and grid voltage sags.
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Future &amp; Ongoing Scaling</h2>
+    <ul>
+      <li>Scaling the proposed single-stage and multi-port architectures toward a <strong>30 kW stack</strong> and an <strong>11 kV, 400 kW / 500 kVA</strong> medium-voltage test facility at IISc Bangalore in collaboration with Delta Electronics India Pvt. Ltd.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Contact: harisyam17@gmail.com</p>
+  </footer>
+
+</body>
+</html>
 
