@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Harisyam P V</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 740px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; background: #fff; }
+    header { border-bottom: 1px solid #e0e0e0; padding-bottom: 16px; margin-bottom: 24px; }
+    h1 { margin: 0 0 4px 0; font-size: 1.85rem; }
+    .subtitle { color: #333; margin: 0 0 14px 0; font-size: 1.05rem; }
+    nav { background: #f6f8fa; padding: 10px 14px; border-radius: 6px; }
+    nav a { margin-right: 18px; color: #0056b3; text-decoration: none; font-weight: 600; }
+    nav a.active { color: #1a1a1a; text-decoration: underline; }
+    a:hover { text-decoration: underline; }
+    h2 { font-size: 1.2rem; margin-top: 28px; margin-bottom: 16px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+    .project { margin-bottom: 22px; }
+    .project h3 { margin: 0 0 2px 0; font-size: 1.05rem; }
+    .collab { color: #0056b3; font-size: 0.9rem; font-style: italic; margin: 0 0 6px 0; }
+    .project p { margin: 0; font-size: 0.96rem; color: #222; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e0e0e0; font-size: 0.9rem; color: #666; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Harisyam P V</h1>
+    <p class="subtitle">Hardware &amp; Firmware Research Projects</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="publications.html">Publications &amp; Patents</a>
+      <a href="activities.html">Activities &amp; Service</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Selected Engineering &amp; Research Projects</h2>
+
+    <div class="project">
+      <h3>Development of Grid-Integrated MVAC to Multi-Port DC Converter (2022–2025)</h3>
+      <p class="collab">In collaboration with Delta Electronics India Pvt. Ltd.</p>
+      <p>Developed a converter topology generating multiple isolated LVDC ports from the MVAC grid using low-voltage modules. Experimentally verified power-mismatch handling across ports on a laboratory prototype achieving a peak efficiency of 95.8%.</p>
+    </div>
+
+    <div class="project">
+      <h3>800 V DC to 1.5 kV AC Single-Stage Converter with Reduced Current Stress (2021–2025)</h3>
+      <p class="collab">Funded by Department of Science and Technology (DST)</p>
+      <p>Designed, built, and tested a 5 kVA, 100 kHz SiC-based dual active bridge (DAB) modular single-stage converter prototype, achieving a peak efficiency of 96.3%.</p>
+    </div>
+
+    <div class="project">
+      <h3>Firmware Development for GaN-Based Fast Charger for 2-Wheelers (2024)</h3>
+      <p class="collab">In collaboration with Ather Energy</p>
+      <p>Designed and implemented closed-loop control firmware in Embedded-C on a TI TMS320F28379D microcontroller for a 3 kW, 250 kHz GaN fast charger comprising a totem-pole PFC AC–DC stage and a DAB DC–DC stage.</p>
+    </div>
+
+    <div class="project">
+      <h3>Model Predictive Control of DAB Converter with TPS Modulation (2023)</h3>
+      <p class="collab">In collaboration with Texas Instruments India</p>
+      <p>Developed a model predictive control (MPC) algorithm for a dual active bridge converter using Triple Phase Shift (TPS) modulation, tracking reference voltage and load step changes within 100 &micro;s on a 400 V, 1 kW prototype.</p>
+    </div>
+
+    <div class="project">
+      <h3>Design and Development of 12 kVA Three-Phase Three-Level Inverter (2022)</h3>
+      <p>Completed hardware design of a 12 kVA, 100 kHz three-level neutral-point-clamped (NPC) inverter utilizing 1200 V GeneSiC SiC MOSFETs and ADuM4135 isolated gate drivers.</p>
+    </div>
+
+    <div class="project">
+      <h3>Fast Closed-Loop Control of DAB Converter with TPS Modulation (2021)</h3>
+      <p class="collab">In collaboration with Texas Instruments India</p>
+      <p>Implemented reduced-order PI closed-loop control minimizing RMS and peak high-frequency transformer current via TPS modulation, achieving a 200 &micro;s step response on a 400 V, 1 kW prototype.</p>
+    </div>
+
+    <div class="project">
+      <h3>Development of Lab Experimental Setup for IISc Coursework (2021)</h3>
+      <p class="collab">IISc Embedded System Design for Power Applications</p>
+      <p>Designed a TMS320F28379D signal-conditioning interface card (ADC/PWM) paired with a reconfigurable low-power hardware board supporting buck, boost, and three-phase inverter topologies.</p>
+    </div>
+
+    <div class="project">
+      <h3>Stability Analysis of Dead-Beat Voltage Control of Buck Converter (2020)</h3>
+      <p>Derived stable operating regions for non-linear dead-beat voltage control as a function of converter parameters and modified the control law to improve transient response.</p>
+    </div>
+
+    <div class="project">
+      <h3>Continuous Control Set MPC for Power Electronics — M.Tech Thesis (2020)</h3>
+      <p class="collab">In collaboration with Texas Instruments India</p>
+      <p>Implemented single-horizon CCS-MPC on a microcontroller for buck and single-phase inverters, benchmarking computational acceleration using on-chip TMU and FPU hardware units.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Contact: harisyam17@gmail.com</p>
+  </footer>
+
+</body>
+</html>
